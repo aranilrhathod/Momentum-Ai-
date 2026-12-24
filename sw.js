@@ -1,4 +1,4 @@
-const CACHE = 'momentum-v1';
+const CACHE = 'momentum-v2';
 const FILES = ['./', './index.html'];
 
 self.addEventListener('install', (e) => {
