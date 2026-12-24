@@ -1,0 +1,24 @@
+{
+  "background_color": "#113764",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "Momentumai",
+  "orientation": "any",
+  "scope": "/Momentum-Ai-/",
+  "short_name": "Momentumai",
+  "start_url": "/Momentum-Ai-/",
+  "theme_color": "#19468d",
+  "icons": [
+    {
+      "src": "/Momentum-Ai-/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/Momentum-Ai-/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "id": "aranilrhathod"
+}
